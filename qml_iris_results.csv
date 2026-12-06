@@ -1,0 +1,2 @@
+dataset,features,train_samples,test_samples,qubits,variational_layers,epochs,seed,hybrid_qml_test_accuracy,logistic_regression_test_accuracy,pennylane_version,torch_version
+Iris: Setosa vs Versicolor,"petal length, petal width",75,25,2,2,100,42,1.0,1.0,0.45.1,2.14.1+cu130
